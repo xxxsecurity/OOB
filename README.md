@@ -1,7 +1,8 @@
 https://xxxsecurity.github.io/OOB/audit-check.sh
 
+Prompt przykladowy: Pobierz ten plik do bazy wiedzy
 
-
+<br><br><br>
 
 
 
